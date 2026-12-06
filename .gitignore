@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# Atari ROMs are copyrighted: install them locally with AutoROM, never commit them.
+*.bin
+*.a26
+ROMS/
+HC ROMS/
